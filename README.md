@@ -1,16 +1,13 @@
-## Hi there 👋
+# hello from Indonesia, i'm xtriggersquad 👋
 
-<!--
-**xtriggersquad/xtriggersquad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building responsive web interfaces with TypeScript & React. Curious about design systems. Based in Indonesia.
 
-Here are some ideas to get you started:
+- 🛠️ Tinkering with side projects on weekends
+- 🎯 This year's goal: ship something every month
+- 🌍 Based in Indonesia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=xtriggersquad&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=dark" alt="xtriggersquad GitHub stats" />
+
+<img width="99%" src="https://github-profile-trophy.vercel.app/?username=xtriggersquad&theme=dark&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies" />
+
+<img src="https://img.shields.io/badge/Vite-39d353?style=for-the-badge&logoColor=white" alt="Vite" /> <img src="https://img.shields.io/badge/TailwindCSS-39d353?style=for-the-badge&logoColor=white" alt="TailwindCSS" /> <img src="https://img.shields.io/badge/Next.js-39d353?style=for-the-badge&logoColor=white" alt="Next.js" />
